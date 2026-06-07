@@ -116,7 +116,7 @@ class _BmiCalculatorScreenState extends State<BmiCalculatorApp> {
                     keyboardType: TextInputType.number,
                     validator: validateHeight,
                     decoration: const InputDecoration(
-                      labelText: 'Height',
+                      labelText: 'Height (50-250)',
                       hintText: 'Example: 170',
                       suffixText: 'cm',
                       border: OutlineInputBorder(),
@@ -132,7 +132,7 @@ class _BmiCalculatorScreenState extends State<BmiCalculatorApp> {
                     keyboardType: TextInputType.number,
                     validator: validateWeight,
                     decoration: const InputDecoration(
-                      labelText: 'Weight',
+                      labelText: 'Weight (20-300)',
                       hintText: 'Example: 70',
                       suffixText: 'kg',
                       border: OutlineInputBorder(),
